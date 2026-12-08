@@ -23,6 +23,13 @@ class GridReader(LineReader):
             grid[i] = list(grid[i])
 
         return grid
+
+class CharacterReader:
+    def __init__(self, file):
+        self.file = file
+
+    def read(self):
+        return list(self.file.read().strip())
     
 class ReaderFactory:
     @classmethod
@@ -31,5 +38,7 @@ class ReaderFactory:
             return CommaReader(file)
         elif type == "grid":
             return GridReader(file)
+        elif type == "character":
+            return CharacterReader(file)
         else:
             return LineReader(file)

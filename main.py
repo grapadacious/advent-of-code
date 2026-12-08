@@ -7,7 +7,6 @@ YEAR = datetime.today().strftime('%Y')
 DAY = datetime.today().strftime('%d')
 
 parser = argparse.ArgumentParser("aoc", add_help=False)
-args = None
 
 FUNCTION_MAP = {
     "init": lambda: Generator(args.year, args.day.zfill(2)).generate(),

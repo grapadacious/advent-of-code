@@ -2,10 +2,10 @@ import os
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 
-CODE_TEMPLATE = """def part_one(input: list[str]):
+CODE_TEMPLATE = """def part_one(input_: list[str]):
     pass
 
-def part_two(input: list[str]):
+def part_two(input_: list[str]):
     pass
 """
 

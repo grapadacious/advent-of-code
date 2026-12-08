@@ -16,7 +16,7 @@ class Printer:
             print("Result: TIMEOUT\n")
         else:
             print(f"Result: {run.result}\n")
-            print(f"Runtme: {util.ns_to_human(run.time)}\n")
+            print(f"Runtime: {util.ns_to_human(run.time)}\n")
         
         if len(run.output.logs) > 0:
             print("-------------------- LOGS --------------------\n")
